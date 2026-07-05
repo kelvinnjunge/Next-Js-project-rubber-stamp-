@@ -1,0 +1,16 @@
+{
+  "name": "Rubberstamp Kenya",
+  "short_name": "Rubberstamp KE",
+  "description": "Custom rubber stamps and company seals in Nairobi, Kenya.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#faf7f0",
+  "theme_color": "#1b2a4a",
+  "icons": [
+    {
+      "src": "/images/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

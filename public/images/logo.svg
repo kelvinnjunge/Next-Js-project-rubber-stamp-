@@ -1,0 +1,49 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Rubberstamp Kenya logo">
+  <defs>
+    <style>
+      .navy { fill: #1b2a4a; }
+      .red { fill: #c8102e; }
+      .paper { fill: #faf7f0; }
+    </style>
+  </defs>
+
+  <!-- Outer seal ring -->
+  <circle cx="256" cy="256" r="230" fill="none" stroke="#1b2a4a" stroke-width="14"/>
+  <circle cx="256" cy="256" r="200" fill="none" stroke="#c8102e" stroke-width="6"/>
+
+  <!-- Perforated inner ring (stamp-edge motif) -->
+  <g fill="#1b2a4a" opacity="0.55">
+    <circle cx="256" cy="46"  r="4"/>
+    <circle cx="324" cy="56"  r="4"/>
+    <circle cx="386" cy="86"  r="4"/>
+    <circle cx="436" cy="136" r="4"/>
+    <circle cx="466" cy="198" r="4"/>
+    <circle cx="476" cy="256" r="4"/>
+    <circle cx="466" cy="314" r="4"/>
+    <circle cx="436" cy="376" r="4"/>
+    <circle cx="386" cy="426" r="4"/>
+    <circle cx="324" cy="456" r="4"/>
+    <circle cx="256" cy="466" r="4"/>
+    <circle cx="188" cy="456" r="4"/>
+    <circle cx="126" cy="426" r="4"/>
+    <circle cx="76"  cy="376" r="4"/>
+    <circle cx="46"  cy="314" r="4"/>
+    <circle cx="36"  cy="256" r="4"/>
+    <circle cx="46"  cy="198" r="4"/>
+    <circle cx="76"  cy="136" r="4"/>
+    <circle cx="126" cy="86"  r="4"/>
+    <circle cx="188" cy="56"  r="4"/>
+  </g>
+
+  <!-- Monogram -->
+  <text x="256" y="270" text-anchor="middle" font-family="'Space Grotesk', 'Arial Black', sans-serif" font-weight="700" font-size="148" fill="#1b2a4a" dominant-baseline="middle">RK</text>
+
+  <!-- Underline accent -->
+  <rect x="176" y="318" width="160" height="10" rx="5" class="red"/>
+
+  <!-- Top arc text: KENYA -->
+  <text font-family="'Space Grotesk', Arial, sans-serif" font-weight="600" font-size="30" fill="#c8102e" letter-spacing="6">
+    <textPath href="#topArc" startOffset="50%" text-anchor="middle">KENYA</textPath>
+  </text>
+  <path id="topArc" d="M 106 256 A 150 150 0 0 1 406 256" fill="none"/>
+</svg>
