@@ -77,7 +77,7 @@ public/images/                   → Product images (currently placeholders — 
 
 ---
 
-## ⚠️ Before going live: replace placeholder images
+##  Before going live: replace placeholder images
 
 All product photos, the hero image, the logo, and the Open Graph image are currently
 **generated placeholders** (clean, on-brand, but clearly not real photos). Find them in
